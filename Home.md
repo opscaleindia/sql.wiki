@@ -23,18 +23,18 @@ FROM movies`
 `SELECT *
 FROM movies`
 
-### Getting the number of rows in a table
+### Getting the total number of entries (includes entries with null values )
 
 `SELECT COUNT (*)
 FROM movies`
 
-### Getting the number of non-missing entries from a column
+### Getting the number of non-null entries from a column (query works for only single columns)
 
 `SELECT COUNT (release_year)
 FROM movies`
 
 
-### Getting the number of distinct non-missing entries from a column
+### Getting the number of distinct non-null entries from a column
 
 `SELECT COUNT (DISTINCT release_year)
 FROM movies`
